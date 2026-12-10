@@ -1,0 +1,16 @@
+@CodeLearn.API_HostAddress = http://localhost:5120
+
+### 1. Get all items (GET)
+GET {{CodeLearn.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+### 2. Create a new item (POST with JSON body)
+# @timeout 300
+POST {{CodeLearn.API_HostAddress}}/api/categories/
+Content-Type: application/json
+
+{
+  "name": "HTML",
+  "urlHandle": "html-blogs"
+}
+
